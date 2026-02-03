@@ -1,0 +1,23 @@
+{
+  "name": "antibot-detector",
+  "clients": ["claude", "vscode", "cursor"],
+  "description": "Detect anti-bot protection systems (Cloudflare, Akamai, DataDome, CAPTCHA, fingerprinting) on any website using a real browser with the Scrapfly Antibot-Detector extension.",
+  "icon": "shield",
+  "tools": [
+    {
+      "name": "detect_antibot",
+      "description": "Analyze a website URL to detect anti-bot systems, CAPTCHAs, and fingerprinting techniques"
+    },
+    {
+      "name": "get_detector_status", 
+      "description": "Check if the browser detector is running"
+    }
+  ],
+  "install": {
+    "npm": "npm install -g scrapfly-antibot-detector-mcp"
+  },
+  "config": {
+    "command": "npx",
+    "args": ["scrapfly-antibot-detector-mcp"]
+  }
+}

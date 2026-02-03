@@ -1,0 +1,63 @@
+{
+  "name": "scrapfly-antibot-detector-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server that uses Scrapfly Antibot-Detector extension to detect anti-bot systems on websites",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "antibot-detector-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "scripts/download-extension.js",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "postinstall": "node scripts/download-extension.js",
+    "download-extension": "node scripts/download-extension.js",
+    "update-extension": "node scripts/download-extension.js --force",
+    "test": "node scripts/test-detection.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "antibot",
+    "bot-detection",
+    "cloudflare",
+    "akamai",
+    "datadome",
+    "perimeterx",
+    "captcha",
+    "recaptcha",
+    "hcaptcha",
+    "web-scraping",
+    "fingerprinting",
+    "claude",
+    "anthropic"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/diegopzz/scrapfly-antibot-detector-mcp"
+  },
+  "homepage": "https://github.com/diegopzz/scrapfly-antibot-detector-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/diegopzz/scrapfly-antibot-detector-mcp/issues"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "puppeteer": "^23.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
